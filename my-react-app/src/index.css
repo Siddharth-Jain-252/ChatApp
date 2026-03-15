@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@theme {
+  /* ── Brand palette ── */
+  --color-teal:       rgb(0, 200, 150);
+  --color-teal-light: rgb(100, 255, 218);
+  --color-teal-dark:  rgb(0, 121, 107);
+  --color-teal-pale:  rgb(224, 247, 242);
+
+  /* ── Background shades ── */
+  --color-night:   rgb(15, 23, 32);
+  --color-night-2: rgb(18, 27, 38);
+  --color-night-3: rgb(22, 33, 46);
+  --color-night-4: rgb(28, 41, 56);
+}

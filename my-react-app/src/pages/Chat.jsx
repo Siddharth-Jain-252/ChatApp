@@ -13,7 +13,7 @@ export default function App() {
   const [messages, setMessages] = useState([]);
 
   const onMessage = useCallback((msg) => {
-    setMessages((prev) => [...prev, { ...msg, id: Date.now() + Math.random() }]);
+    setMessages((prev) => [...prev, { ...msg, id: Date.now() + Math.random(), timestamp: Date.now() }]);
   }, []);
 
   const { connected, sendMessage, connect, disconnect } = useWebSocket(onMessage);
@@ -51,7 +51,13 @@ export default function App() {
   }
 
   return (
-    <div className="flex flex-col h-screen max-w-5xl mx-auto bg-night-2 border-x border-teal/[0.08]">
+    <div
+      className="flex flex-col h-screen max-w-5xl mx-auto border-x"
+      style={{
+        background: "rgb(15, 23, 32)",
+        borderColor: "rgba(0,200,150,0.08)",
+      }}
+    >
       <Header
         username={username}
         lobbyId={lobbyId}

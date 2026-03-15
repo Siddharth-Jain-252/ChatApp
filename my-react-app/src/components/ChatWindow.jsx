@@ -11,12 +11,17 @@ export default function ChatWindow({ messages, currentUser }) {
   }, [messages]);
 
   return (
-    <main className="flex-1 overflow-y-auto custom-scroll px-4 md:px-6 py-6">
+    <main
+      className="flex-1 overflow-y-auto custom-scroll px-4 md:px-6 py-6"
+      style={{ background: "rgb(15, 23, 32)" }}
+    >
       <div className="flex flex-col gap-1 min-h-full justify-end">
         {messages.length === 0 && (
-          <div className="flex flex-col items-center justify-center gap-3 py-16 text-teal/40">
-            <span className="text-4xl opacity-40">💬</span>
-            <p className="text-sm">No messages yet. Start the conversation!</p>
+          <div className="flex flex-col items-center justify-center gap-3 py-16">
+            <span className="text-4xl" style={{ opacity: 0.3 }}>💬</span>
+            <p className="text-sm" style={{ color: "rgba(0,200,150,0.4)" }}>
+              No messages yet. Start the conversation!
+            </p>
           </div>
         )}
 
